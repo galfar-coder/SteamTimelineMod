@@ -1,6 +1,4 @@
-/deps
 /deps/
-/deps/**
-/obj
-/bin
-/.idea
+/obj/
+/bin/
+/.idea/
